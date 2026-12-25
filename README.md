@@ -1,10 +1,9 @@
-[README_1.md]
 # Posto de Estudo
 
 App de estudos para concursos da Bahia (TI, Polícia Militar, Civil e Federal). Todo o app está em `index.html`.
 
 ## O que funciona fora do Claude
-- Radar Bahia, Plano de estudos, Prova real (correção por gabarito) e abertura de PDF/TXT.
+- Radar Bahia, Plano de estudos, Prova real (correção por gabarito), Banco com 60 questões inéditas comentadas e abertura de PDF/TXT.
 
 ## O que só funciona dentro do Claude
 - Gerar questões, simulado, debate, análise, correção de redação e pesquisa de editais (usam a IA).
