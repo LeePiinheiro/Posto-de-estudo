@@ -1,4 +1,4 @@
-[README_1.md](https://github.com/user-attachments/files/36850027/README_1.md)
+[README_1.md]
 # Posto de Estudo
 
 App de estudos para concursos da Bahia (TI, Polícia Militar, Civil e Federal). Todo o app está em `index.html`.
